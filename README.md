@@ -19,7 +19,4 @@ Request Body: JSON array of numbers
 
 UI Screenshot
 
-Replace the image below with your actual UI screenshot.
-
-Add your UI image like this:
 ![App UI](demo.png)
